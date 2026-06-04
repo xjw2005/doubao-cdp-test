@@ -1,0 +1,17 @@
+{
+  "name": "doubao-cdp-test",
+  "version": "0.1.0",
+  "description": "Doubao CDP automation scaffold modeled after the DeepSeek runner.",
+  "main": "doubao-cdp-runner.js",
+  "scripts": {
+    "doubao": "node doubao-cdp-runner.js",
+    "test": "node --check doubao-cdp-runner.js && node doubao-cdp-runner.js --help"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright-core": "^1.60.0"
+  }
+}

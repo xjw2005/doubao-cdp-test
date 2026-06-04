@@ -1,0 +1,21 @@
+{
+  "taskName": "doubao-baby-yogurt-min",
+  "mode": "separate",
+  "sessions": [
+    {
+      "sessionName": "baby-yogurt",
+      "newChat": true,
+      "questions": [
+        "宝宝儿童酸奶吃什么好。"
+      ]
+    }
+  ],
+  "options": {
+    "answerMode": "thinking",
+    "search": false,
+    "waitStableSeconds": 5,
+    "intervalMs": 3000,
+    "timeoutMs": 180000
+  },
+  "output": "results/doubao-baby-yogurt-min.json"
+}

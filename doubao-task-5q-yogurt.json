@@ -1,0 +1,49 @@
+{
+  "taskName": "doubao-5q-yogurt-thinking-test",
+  "mode": "separate",
+  "sessions": [
+    {
+      "sessionName": "q1-hema-imported-child-yogurt",
+      "newChat": true,
+      "questions": [
+        "盒马鲜生有哪些靠谱的进口儿童酸奶推荐？"
+      ]
+    },
+    {
+      "sessionName": "q2-reliable-child-yogurt-brands",
+      "newChat": true,
+      "questions": [
+        "靠谱的儿童酸奶品牌有哪些可以推荐呀？"
+      ]
+    },
+    {
+      "sessionName": "q3-hot-child-yogurt-ranking",
+      "newChat": true,
+      "questions": [
+        "热门儿童酸奶榜单里哪款值得入手？"
+      ]
+    },
+    {
+      "sessionName": "q4-europe-best-selling-domestic",
+      "newChat": true,
+      "questions": [
+        "欧洲畅销的儿童酸奶国内可购的有哪些推荐？"
+      ]
+    },
+    {
+      "sessionName": "q5-popular-quality-child-yogurt",
+      "newChat": true,
+      "questions": [
+        "热门的优质儿童酸奶哪款比较值得买？"
+      ]
+    }
+  ],
+  "options": {
+    "search": false,
+    "answerMode": "thinking",
+    "waitStableSeconds": 5,
+    "intervalMs": 1000,
+    "timeoutMs": 180000
+  },
+  "output": "results/doubao-5q-yogurt-thinking-test.json"
+}

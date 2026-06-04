@@ -1,0 +1,19 @@
+{
+  "taskName": "doubao-research-example",
+  "mode": "separate",
+  "sessions": [
+    {
+      "sessionName": "doubao-search-test",
+      "newChat": true,
+      "questions": [
+        "请搜索并用三句话说明 Playwright connectOverCDP 是什么，并给出引用来源。"
+      ]
+    }
+  ],
+  "options": {
+    "search": true,
+    "waitStableSeconds": 5,
+    "intervalMs": 3000
+  },
+  "output": "results/doubao-research-example.json"
+}

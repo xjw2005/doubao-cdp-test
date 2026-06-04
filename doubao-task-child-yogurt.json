@@ -1,0 +1,20 @@
+{
+  "taskName": "doubao-child-yogurt",
+  "mode": "separate",
+  "sessions": [
+    {
+      "sessionName": "child-yogurt",
+      "newChat": true,
+      "questions": [
+        "请联网搜索并回答：儿童酸奶怎么选？请用三点给出给家长的建议，并列出引用来源。"
+      ]
+    }
+  ],
+  "options": {
+    "search": true,
+    "waitStableSeconds": 5,
+    "intervalMs": 1000,
+    "timeoutMs": 180000
+  },
+  "output": "results/doubao-child-yogurt.json"
+}

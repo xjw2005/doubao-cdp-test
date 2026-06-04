@@ -1,0 +1,21 @@
+{
+  "taskName": "doubao-thinking-mode-test",
+  "mode": "separate",
+  "sessions": [
+    {
+      "sessionName": "thinking-mode-test",
+      "newChat": true,
+      "questions": [
+        "请用一句话说明你现在正在使用思考模式回答。"
+      ]
+    }
+  ],
+  "options": {
+    "search": false,
+    "answerMode": "thinking",
+    "waitStableSeconds": 3,
+    "intervalMs": 500,
+    "timeoutMs": 120000
+  },
+  "output": "results/doubao-thinking-mode-test.json"
+}
